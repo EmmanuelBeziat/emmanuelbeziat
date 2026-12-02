@@ -51,8 +51,12 @@ export default ({ mode }) => {
 			svg(),
 		],
 		css: {
-			devSourcemap: true,
 			minify: 'esbuild'
+		},
+		dev: {
+			sourcemap: {
+				css: true
+			}
 		},
 		assetsInclude: ['**/*.avifs'],
 		resolve: {
